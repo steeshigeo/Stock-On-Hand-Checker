@@ -1,15 +1,7 @@
 {
-  "generatedAt": "2026-12-20T00:45:05.072533Z",
-  "sourceDate": "2026-12-12T09:50:39",
+  "generatedAt": "2026-12-20T05:42:13.040749Z",
+  "sourceDate": "2026-12-20T09:35:12",
   "items": [
-    {
-      "kategori": "AirPods",
-      "kode": "APPMXP63ID/A",
-      "nama": "AIRPODS 4",
-      "stok": 2,
-      "baris": 1,
-      "qtyKolom": 2
-    },
     {
       "kategori": "AirPods",
       "kode": "APPMXP93ID/A",
@@ -22,17 +14,17 @@
       "kategori": "AirPods",
       "kode": "APPMKFW4ID/A",
       "nama": "AIRPODS 5",
-      "stok": 48,
+      "stok": 53,
       "baris": 1,
-      "qtyKolom": 48
+      "qtyKolom": 53
     },
     {
       "kategori": "AirPods",
       "kode": "APPMKFT4ID/A",
       "nama": "AIRPODS 5 (WC)",
-      "stok": 33,
+      "stok": 30,
       "baris": 1,
-      "qtyKolom": 33
+      "qtyKolom": 30
     },
     {
       "kategori": "AirPods",
@@ -46,9 +38,9 @@
       "kategori": "AirPods",
       "kode": "APPMHWK4ID/A",
       "nama": "AIRPODS MAX 2 MIDNIGHT",
-      "stok": 7,
+      "stok": 6,
       "baris": 1,
-      "qtyKolom": 7
+      "qtyKolom": 6
     },
     {
       "kategori": "AirPods",
@@ -78,9 +70,9 @@
       "kategori": "AirPods",
       "kode": "APPMFHP4ID/A",
       "nama": "AIRPODS PRO 3",
-      "stok": 35,
+      "stok": 21,
       "baris": 1,
-      "qtyKolom": 35
+      "qtyKolom": 21
     },
     {
       "kategori": "AirPods",
@@ -118,9 +110,9 @@
       "kategori": "AirPods",
       "kode": "APPMWTY3FE/A",
       "nama": "EARPODS WITH LIGHTNING CONNECTOR",
-      "stok": 3,
+      "stok": 2,
       "baris": 1,
-      "qtyKolom": 3
+      "qtyKolom": 2
     },
     {
       "kategori": "Apple Watch",
@@ -148,48 +140,32 @@
     },
     {
       "kategori": "Apple Watch",
-      "kode": "APPMJE74ID/A",
-      "nama": "APPLE WATCH 12 42 SG AL NB SB SM GPS-IND",
-      "stok": 7,
-      "baris": 7,
-      "qtyKolom": 7
-    },
-    {
-      "kategori": "Apple Watch",
-      "kode": "APPMKD84ID/A",
-      "nama": "APPLE WATCH 12 46 DB AL DB MI ML GPS-IND",
-      "stok": 1,
-      "baris": 1,
-      "qtyKolom": 1
-    },
-    {
-      "kategori": "Apple Watch",
-      "kode": "APPMJEU4ID/A",
-      "nama": "APPLE WATCH 12 46 DB AL OL SB ML GPS-IND",
+      "kode": "APPMJEF4ID/A",
+      "nama": "APPLE WATCH 12 42 DB AL OL SB SM GPS-IND",
       "stok": 2,
       "baris": 2,
       "qtyKolom": 2
     },
     {
       "kategori": "Apple Watch",
+      "kode": "APPMJE74ID/A",
+      "nama": "APPLE WATCH 12 42 SG AL NB SB SM GPS-IND",
+      "stok": 4,
+      "baris": 4,
+      "qtyKolom": 4
+    },
+    {
+      "kategori": "Apple Watch",
       "kode": "APPMJEJ4ID/A",
       "nama": "APPLE WATCH 12 46 SG AL NB SB ML GPS-IND",
-      "stok": 12,
-      "baris": 12,
-      "qtyKolom": 12
+      "stok": 10,
+      "baris": 10,
+      "qtyKolom": 10
     },
     {
       "kategori": "Apple Watch",
       "kode": "APPMEH94ID/A",
       "nama": "APPLE WATCH SE 3 40 M AL M SB SM GPS-IND",
-      "stok": 8,
-      "baris": 8,
-      "qtyKolom": 8
-    },
-    {
-      "kategori": "Apple Watch",
-      "kode": "APPMEH34ID/A",
-      "nama": "APPLE WATCH SE 3 40 S AL S SB SM GPS-IND",
       "stok": 5,
       "baris": 5,
       "qtyKolom": 5
@@ -198,17 +174,9 @@
       "kategori": "Apple Watch",
       "kode": "APPMJL94ID/A",
       "nama": "APPLE WATCH SE 3 44 M AL N SB ML GPS2027",
-      "stok": 6,
-      "baris": 6,
-      "qtyKolom": 6
-    },
-    {
-      "kategori": "Apple Watch",
-      "kode": "APPMJL54ID/A",
-      "nama": "APPLE WATCH SE 3 44 S AL S SB ML GPS2027",
-      "stok": 1,
-      "baris": 1,
-      "qtyKolom": 1
+      "stok": 4,
+      "baris": 4,
+      "qtyKolom": 4
     },
     {
       "kategori": "Apple Watch",
@@ -267,20 +235,44 @@
       "qtyKolom": 3
     },
     {
-      "kategori": "Apple Watch",
-      "kode": "APPMJAY4ID/A",
-      "nama": "APPLE WATCH ULTRA4 49 BK TI TRN B OB-IND",
-      "stok": 1,
-      "baris": 1,
-      "qtyKolom": 1
+      "kategori": "Mac",
+      "kode": "APPMDHF4ID/A",
+      "nama": "MBA 13.6 MDN/M5/10C GPU/16GB/1TB-IND",
+      "stok": 2,
+      "baris": 2,
+      "qtyKolom": 2
+    },
+    {
+      "kategori": "Mac",
+      "kode": "APPMDHG4ID/A",
+      "nama": "MBA 13.6 MDN/M5/10C GPU/24GB/1TB-IND",
+      "stok": 2,
+      "baris": 2,
+      "qtyKolom": 2
+    },
+    {
+      "kategori": "Mac",
+      "kode": "APPMDHE4ID/A",
+      "nama": "MBA 13.6 MDN/M5/8C GPU/16GB/512GB-IND",
+      "stok": 4,
+      "baris": 4,
+      "qtyKolom": 4
+    },
+    {
+      "kategori": "Mac",
+      "kode": "APPMDHJ4ID/A",
+      "nama": "MBA 13.6 SKY/M5/10C GPU/16GB/1TB-IND",
+      "stok": 2,
+      "baris": 2,
+      "qtyKolom": 2
     },
     {
       "kategori": "Mac",
       "kode": "APPMDHH4ID/A",
       "nama": "MBA 13.6 SKY/M5/8C GPU/16GB/512GB-IND",
-      "stok": 6,
-      "baris": 6,
-      "qtyKolom": 6
+      "stok": 8,
+      "baris": 8,
+      "qtyKolom": 8
     },
     {
       "kategori": "Mac",
@@ -294,14 +286,30 @@
       "kategori": "Mac",
       "kode": "APPMDH74ID/A",
       "nama": "MBA 13.6 SLV/M5/8C GPU/16GB/512GB-IND",
-      "stok": 10,
-      "baris": 10,
-      "qtyKolom": 10
+      "stok": 12,
+      "baris": 12,
+      "qtyKolom": 12
     },
     {
       "kategori": "Mac",
       "kode": "APPMDHC4ID/A",
       "nama": "MBA 13.6 STL/M5/10C GPU/16GB/1TB-IND",
+      "stok": 2,
+      "baris": 2,
+      "qtyKolom": 2
+    },
+    {
+      "kategori": "Mac",
+      "kode": "APPMDHD4ID/A",
+      "nama": "MBA 13.6 STL/M5/10C GPU/24GB/1TB-IND",
+      "stok": 1,
+      "baris": 1,
+      "qtyKolom": 1
+    },
+    {
+      "kategori": "Mac",
+      "kode": "APPMDHA4ID/A",
+      "nama": "MBA 13.6 STL/M5/8C GPU/16GB/512GB-IND",
       "stok": 3,
       "baris": 3,
       "qtyKolom": 3
@@ -334,25 +342,25 @@
       "kategori": "Mac",
       "kode": "APPMHFH4ID/A",
       "nama": "MBN 13 BLS/8GB/256GB-IND",
-      "stok": 1,
-      "baris": 1,
-      "qtyKolom": 1
+      "stok": 5,
+      "baris": 5,
+      "qtyKolom": 5
     },
     {
       "kategori": "Mac",
       "kode": "APPMHFJ4ID/A",
       "nama": "MBN 13 BLS/8GB/512GB-IND",
-      "stok": 2,
-      "baris": 2,
-      "qtyKolom": 2
+      "stok": 5,
+      "baris": 5,
+      "qtyKolom": 5
     },
     {
       "kategori": "Mac",
       "kode": "APPMHFD4ID/A",
       "nama": "MBN 13 CIT/8GB/256GB-IND",
-      "stok": 2,
-      "baris": 2,
-      "qtyKolom": 2
+      "stok": 1,
+      "baris": 1,
+      "qtyKolom": 1
     },
     {
       "kategori": "Mac",
@@ -361,6 +369,14 @@
       "stok": 1,
       "baris": 1,
       "qtyKolom": 1
+    },
+    {
+      "kategori": "Mac",
+      "kode": "APPMHFF4ID/A",
+      "nama": "MBN 13 IND/8GB/256GB-IND",
+      "stok": 2,
+      "baris": 2,
+      "qtyKolom": 2
     },
     {
       "kategori": "Mac",
@@ -382,14 +398,6 @@
       "kategori": "Mac",
       "kode": "APPMHFC4ID/A",
       "nama": "MBN 13 SLV/8GB/512GB-IND",
-      "stok": 1,
-      "baris": 1,
-      "qtyKolom": 1
-    },
-    {
-      "kategori": "Mac",
-      "kode": "APPMGDQ4ID/A",
-      "nama": "MBP 14 SL/M5/MAX/18C/32CGPU/36GB/2T-IND",
       "stok": 1,
       "baris": 1,
       "qtyKolom": 1
@@ -446,9 +454,9 @@
       "kategori": "iPad",
       "kode": "APPMD4E4PA/A",
       "nama": "IPAD 11TH WI-FI 128GB PINK",
-      "stok": 6,
-      "baris": 6,
-      "qtyKolom": 6
+      "stok": 1,
+      "baris": 1,
+      "qtyKolom": 1
     },
     {
       "kategori": "iPad",
@@ -470,41 +478,17 @@
       "kategori": "iPad",
       "kode": "APPMH304PA/A",
       "nama": "IPAD AIR 11 WIFI 128GB SPG M4",
-      "stok": 6,
-      "baris": 6,
-      "qtyKolom": 6
-    },
-    {
-      "kategori": "iPad",
-      "kode": "APPMH334PA/A",
-      "nama": "IPAD AIR 11 WIFI 128GB STL M4",
-      "stok": 2,
-      "baris": 2,
-      "qtyKolom": 2
-    },
-    {
-      "kategori": "iPad",
-      "kode": "APPMH3D4PA/A",
-      "nama": "IPAD AIR 11 WIFI 512GB STL M4",
-      "stok": 1,
-      "baris": 1,
-      "qtyKolom": 1
+      "stok": 3,
+      "baris": 3,
+      "qtyKolom": 3
     },
     {
       "kategori": "iPad",
       "kode": "APPMDWK4PA/A",
       "nama": "IPAD PRO  11-INCH M5 WI-FI 256GB SPACE B",
-      "stok": 4,
-      "baris": 4,
-      "qtyKolom": 4
-    },
-    {
-      "kategori": "iPad",
-      "kode": "APPMDYL4PA/A",
-      "nama": "IPAD PRO  13-INCH M5 WI-FI 512GB SPACE B",
-      "stok": 1,
-      "baris": 1,
-      "qtyKolom": 1
+      "stok": 2,
+      "baris": 2,
+      "qtyKolom": 2
     },
     {
       "kategori": "iPad",
@@ -550,9 +534,9 @@
       "kategori": "iPhone",
       "kode": "APPMTP13ID/A",
       "nama": "IPHONE 15 128GB PINK",
-      "stok": 5,
-      "baris": 5,
-      "qtyKolom": 5
+      "stok": 6,
+      "baris": 6,
+      "qtyKolom": 6
     },
     {
       "kategori": "iPhone",
@@ -582,9 +566,9 @@
       "kategori": "iPhone",
       "kode": "APPMYEA3ID/A",
       "nama": "IPHONE 16 128GB PINK",
-      "stok": 4,
-      "baris": 4,
-      "qtyKolom": 4
+      "stok": 3,
+      "baris": 3,
+      "qtyKolom": 3
     },
     {
       "kategori": "iPhone",
@@ -598,9 +582,9 @@
       "kategori": "iPhone",
       "kode": "APPMYEC3ID/A",
       "nama": "IPHONE 16 128GB ULTRAMARINE",
-      "stok": 4,
-      "baris": 4,
-      "qtyKolom": 4
+      "stok": 3,
+      "baris": 3,
+      "qtyKolom": 3
     },
     {
       "kategori": "iPhone",
@@ -654,49 +638,49 @@
       "kategori": "iPhone",
       "kode": "APPMG6J4ID/A",
       "nama": "IPHONE 17 256GB BLACK",
-      "stok": 5,
-      "baris": 5,
-      "qtyKolom": 5
+      "stok": 14,
+      "baris": 14,
+      "qtyKolom": 14
     },
     {
       "kategori": "iPhone",
       "kode": "APPMG6M4ID/A",
       "nama": "IPHONE 17 256GB LAVENDER",
-      "stok": 20,
-      "baris": 20,
-      "qtyKolom": 20
+      "stok": 16,
+      "baris": 16,
+      "qtyKolom": 16
     },
     {
       "kategori": "iPhone",
       "kode": "APPMG6L4ID/A",
       "nama": "IPHONE 17 256GB MIST BLUE",
-      "stok": 8,
-      "baris": 8,
-      "qtyKolom": 8
+      "stok": 7,
+      "baris": 7,
+      "qtyKolom": 7
     },
     {
       "kategori": "iPhone",
       "kode": "APPMG6N4ID/A",
       "nama": "IPHONE 17 256GB SAGE",
-      "stok": 18,
-      "baris": 18,
-      "qtyKolom": 18
+      "stok": 12,
+      "baris": 12,
+      "qtyKolom": 12
     },
     {
       "kategori": "iPhone",
       "kode": "APPMG6K4ID/A",
       "nama": "IPHONE 17 256GB WHITE",
-      "stok": 8,
-      "baris": 8,
-      "qtyKolom": 8
+      "stok": 7,
+      "baris": 7,
+      "qtyKolom": 7
     },
     {
       "kategori": "iPhone",
       "kode": "APPMG6U4ID/A",
       "nama": "IPHONE 17 512GB LAVENDER",
-      "stok": 3,
-      "baris": 3,
-      "qtyKolom": 3
+      "stok": 2,
+      "baris": 2,
+      "qtyKolom": 2
     },
     {
       "kategori": "iPhone",
@@ -726,9 +710,9 @@
       "kategori": "iPhone",
       "kode": "APPMFYN4ID/A",
       "nama": "IPHONE 17 PRO MAX 256GB COSMIC ORANGE",
-      "stok": 12,
-      "baris": 12,
-      "qtyKolom": 12
+      "stok": 7,
+      "baris": 7,
+      "qtyKolom": 7
     },
     {
       "kategori": "iPhone",
@@ -758,33 +742,33 @@
       "kategori": "iPhone",
       "kode": "APPMFYU4ID/A",
       "nama": "IPHONE 17 PRO MAX 512GB DEEP BLUE",
-      "stok": 16,
-      "baris": 16,
-      "qtyKolom": 16
+      "stok": 15,
+      "baris": 15,
+      "qtyKolom": 15
     },
     {
       "kategori": "iPhone",
       "kode": "APPMHRV4ID/A",
       "nama": "IPHONE 17E 256GB BLACK",
-      "stok": 3,
-      "baris": 3,
-      "qtyKolom": 3
+      "stok": 2,
+      "baris": 2,
+      "qtyKolom": 2
     },
     {
       "kategori": "iPhone",
       "kode": "APPMHRX4ID/A",
       "nama": "IPHONE 17E 256GB SOFT PINK",
-      "stok": 5,
-      "baris": 5,
-      "qtyKolom": 5
+      "stok": 4,
+      "baris": 4,
+      "qtyKolom": 4
     },
     {
       "kategori": "iPhone",
       "kode": "APPMHRW4ID/A",
       "nama": "IPHONE 17E 256GB WHITE",
-      "stok": 2,
-      "baris": 2,
-      "qtyKolom": 2
+      "stok": 1,
+      "baris": 1,
+      "qtyKolom": 1
     },
     {
       "kategori": "iPhone",
@@ -798,9 +782,9 @@
       "kategori": "iPhone",
       "kode": "APPMJT14ID/A",
       "nama": "IPHONE 18 PRO 1TB BURGUNDY",
-      "stok": 2,
-      "baris": 2,
-      "qtyKolom": 2
+      "stok": 1,
+      "baris": 1,
+      "qtyKolom": 1
     },
     {
       "kategori": "iPhone",
@@ -814,33 +798,33 @@
       "kategori": "iPhone",
       "kode": "APPMJRP4ID/A",
       "nama": "IPHONE 18 PRO 256GB BLACK",
-      "stok": 10,
-      "baris": 10,
-      "qtyKolom": 10
+      "stok": 18,
+      "baris": 18,
+      "qtyKolom": 18
     },
     {
       "kategori": "iPhone",
       "kode": "APPMJRR4ID/A",
       "nama": "IPHONE 18 PRO 256GB BURGUNDY",
-      "stok": 45,
-      "baris": 45,
-      "qtyKolom": 45
+      "stok": 34,
+      "baris": 34,
+      "qtyKolom": 34
     },
     {
       "kategori": "iPhone",
       "kode": "APPMJRT4ID/A",
       "nama": "IPHONE 18 PRO 256GB GLACIER",
-      "stok": 22,
-      "baris": 22,
-      "qtyKolom": 22
+      "stok": 13,
+      "baris": 13,
+      "qtyKolom": 13
     },
     {
       "kategori": "iPhone",
       "kode": "APPMJRQ4ID/A",
       "nama": "IPHONE 18 PRO 256GB SILVER",
-      "stok": 19,
-      "baris": 19,
-      "qtyKolom": 19
+      "stok": 12,
+      "baris": 12,
+      "qtyKolom": 12
     },
     {
       "kategori": "iPhone",
@@ -878,30 +862,38 @@
       "kategori": "iPhone",
       "kode": "APPMJRU4ID/A",
       "nama": "IPHONE 18 PRO 512GB BLACK",
-      "stok": 5,
-      "baris": 5,
-      "qtyKolom": 5
+      "stok": 4,
+      "baris": 4,
+      "qtyKolom": 4
     },
     {
       "kategori": "iPhone",
       "kode": "APPMJRW4ID/A",
       "nama": "IPHONE 18 PRO 512GB BURGUNDY",
-      "stok": 21,
-      "baris": 21,
-      "qtyKolom": 21
+      "stok": 19,
+      "baris": 19,
+      "qtyKolom": 19
     },
     {
       "kategori": "iPhone",
       "kode": "APPMJRX4ID/A",
       "nama": "IPHONE 18 PRO 512GB GLACIER",
-      "stok": 10,
-      "baris": 10,
-      "qtyKolom": 10
+      "stok": 9,
+      "baris": 9,
+      "qtyKolom": 9
     },
     {
       "kategori": "iPhone",
       "kode": "APPMJRV4ID/A",
       "nama": "IPHONE 18 PRO 512GB SILVER",
+      "stok": 1,
+      "baris": 1,
+      "qtyKolom": 1
+    },
+    {
+      "kategori": "iPhone",
+      "kode": "APPMJXX4ID/A",
+      "nama": "IPHONE 18 PRO MAX 1TB BLACK",
       "stok": 1,
       "baris": 1,
       "qtyKolom": 1
@@ -916,43 +908,35 @@
     },
     {
       "kategori": "iPhone",
-      "kode": "APPMJXY4ID/A",
-      "nama": "IPHONE 18 PRO MAX 1TB SILVER",
-      "stok": 1,
-      "baris": 1,
-      "qtyKolom": 1
-    },
-    {
-      "kategori": "iPhone",
       "kode": "APPMJXN4ID/A",
       "nama": "IPHONE 18 PRO MAX 256GB BLACK",
-      "stok": 42,
-      "baris": 42,
-      "qtyKolom": 42
+      "stok": 39,
+      "baris": 39,
+      "qtyKolom": 39
     },
     {
       "kategori": "iPhone",
       "kode": "APPMJXQ4ID/A",
       "nama": "IPHONE 18 PRO MAX 256GB BURGUNDY",
-      "stok": 90,
-      "baris": 90,
-      "qtyKolom": 90
+      "stok": 129,
+      "baris": 129,
+      "qtyKolom": 129
     },
     {
       "kategori": "iPhone",
       "kode": "APPMJXR4ID/A",
       "nama": "IPHONE 18 PRO MAX 256GB GLACIER",
-      "stok": 74,
-      "baris": 74,
-      "qtyKolom": 74
+      "stok": 70,
+      "baris": 70,
+      "qtyKolom": 70
     },
     {
       "kategori": "iPhone",
       "kode": "APPMJXP4ID/A",
       "nama": "IPHONE 18 PRO MAX 256GB SILVER",
-      "stok": 38,
-      "baris": 38,
-      "qtyKolom": 38
+      "stok": 37,
+      "baris": 37,
+      "qtyKolom": 37
     },
     {
       "kategori": "iPhone",
@@ -982,25 +966,25 @@
       "kategori": "iPhone",
       "kode": "APPMJXV4ID/A",
       "nama": "IPHONE 18 PRO MAX 512GB BURGUNDY",
-      "stok": 20,
-      "baris": 20,
-      "qtyKolom": 20
+      "stok": 21,
+      "baris": 21,
+      "qtyKolom": 21
     },
     {
       "kategori": "iPhone",
       "kode": "APPMJXW4ID/A",
       "nama": "IPHONE 18 PRO MAX 512GB GLACIER",
-      "stok": 14,
-      "baris": 14,
-      "qtyKolom": 14
+      "stok": 15,
+      "baris": 15,
+      "qtyKolom": 15
     },
     {
       "kategori": "iPhone",
       "kode": "APPMJXU4ID/A",
       "nama": "IPHONE 18 PRO MAX 512GB SILVER",
-      "stok": 4,
-      "baris": 4,
-      "qtyKolom": 4
+      "stok": 3,
+      "baris": 3,
+      "qtyKolom": 3
     }
   ]
 }
